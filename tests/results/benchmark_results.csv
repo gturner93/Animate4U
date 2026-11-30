@@ -1,0 +1,4 @@
+Method,Mean_Shake_Drop_Pct,Max_Loc_Component_Drift_m,Max_Rot_Component_Drift_rad,Runtime_ms,Runs,Blender_Version,Input
+Blender Legacy Smooth,85.59,0.0467,0.041962,0.26,5,5.0.1,Synthetic 120-frame armature
+Blender Gaussian Smooth,94.94,0.073122,0.03951,0.47,5,5.0.1,Synthetic 120-frame armature
+Animate4U (Savitzky-Golay + natural cubic),80.52,0.0,0.0,2.82,5,5.0.1,Synthetic 120-frame armature
